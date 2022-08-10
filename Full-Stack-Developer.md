@@ -1,5 +1,3 @@
-# FULL-STACK DEVELOPER WANTED
-
 ## What we offer
 
 * Full Stack Junior Developer 8-16 euro/h freelance (or 4000-7000 lei net salary)
