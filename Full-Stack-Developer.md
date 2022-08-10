@@ -22,13 +22,13 @@
 * Problems: data ingestion with minimum latency, multi-tenant, payment systems and crypto, enterprise services
 
 ## Process
-
-1. **Resume**
+1. **Resume**  
    Send your resume at jobs@revobet.com
-2. **Offline Testing** - 1h
+2. **Offline Testing** - 5min-1h   
    Respond to one or more of the offline tests.
-3. **Live Coding & Interview** - 1h30m
+3. **Live Coding & Interview** - 1h30m  
    A short session of live coding and to discuss your experience and knowledge.
-4. **Proposal & Acceptance**
-   Offer you a rate according to the potential value that you could add to the project and agree on a weekly effort, a start date and the collaboration form or constructive feedback (some resources that could be studied). We also suggest a growth plan: the next level rate and criteria.
-5. **Start the collaboration**
+4. **Proposal & Acceptance**  
+   Offer a rate and agree on a weekly effort, a start date and the collaboration form or constructive feedback (some resources that could be studied). We also suggest a growth plan: the next level rate and goals.
+5. **Start the collaboration**  
+   Clarify details, sign contract
